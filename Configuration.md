@@ -474,3 +474,56 @@ chat-codes:
   ":italic:": ITALIC
   ":reset:": RESET
 ```
+
+# Language Customization
+To create a custom translation set **general.language: custom** in config.yml and edit locale_custom.yml. This file contains all plugin messages.
+
+## Global
+```yaml
+global:
+  metrics-enabled: ""
+
+  checking-for-updates: ""
+  update-available: ""
+  no-update-available: ""
+  unable-to-check-for-updates: ""
+
+  configuration-outdated: ""
+  language-configuration-outdated: ""
+  failed-to-save-configuration: ""
+
+  first-time-message: ""
+
+  no-api-key-set: ""
+
+  no-permission: ""
+  invalid-syntax: ""
+  invalid-syntax-usage: ""
+```
+
+## PixelChat Command
+```yaml
+pixelchat:
+  version: ""
+  developer: ""
+  plugin-website: ""
+  report-bugs: ""
+  reload: ""
+
+  chatguard:
+    struck-player: ""
+    removed-player-strikes: ""
+```
+
+## ChatGuard Module
+```yaml
+chatguard:
+  cleared-strikes-on-server-restart: ""
+
+  player:
+    message-blocked: ""
+    message-censored: ""
+    kick: ""
+    ban-temporary: ""
+    ban-permanent: ""
+```
